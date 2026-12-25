@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.OneOfOurs.gen.cpp.obj": [
+			"Master_Character.gen.cpp.obj",
+			"OneOfOurs.init.gen.cpp.obj"
+		]
+	}
+}

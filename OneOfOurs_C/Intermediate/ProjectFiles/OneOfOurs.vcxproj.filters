@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\OneOfOurs.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\OneOfOurs.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\OneOfOursEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\OneOfOurs">
+      <UniqueIdentifier>{41A42D7D-9172-33FA-8AC7-347801F007AF}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\OneOfOurs\OneOfOurs.Build.cs">
+      <Filter>Source\OneOfOurs</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\OneOfOurs\OneOfOurs.cpp">
+      <Filter>Source\OneOfOurs</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\OneOfOurs\OneOfOurs.h">
+      <Filter>Source\OneOfOurs</Filter>
+    </ClInclude>
+    <Filter Include="Source\OneOfOurs\GameFiles">
+      <UniqueIdentifier>{7C433DA9-ACD2-3657-A3B7-39B980B0E908}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\OneOfOurs\GameFiles\Master_Character.cpp">
+      <Filter>Source\OneOfOurs\GameFiles</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\OneOfOurs\GameFiles\Master_Character.h">
+      <Filter>Source\OneOfOurs\GameFiles</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "g:\\.gamedev\\oneofours\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\oneofours\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "g:\\.gamedev\\oneofours\\intermediate\\build\\win64\\x64\\oneofourseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "g:\\.gamedev\\oneofours\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\oneofours\\definitions.oneofours.h",
+            "f:\\epicgames\\ue_5.6\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

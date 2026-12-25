@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-OneOfOurs.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"G:/.GameDev/OneOfOurs/Intermediate/Build/Win64/x64/OneOfOursEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"G:/.GameDev/OneOfOurs/Intermediate/Build/Win64/x64/UnrealEditor/Development/OneOfOurs/Module.OneOfOurs.gen.cpp.obj"
+"G:/.GameDev/OneOfOurs/Intermediate/Build/Win64/x64/UnrealEditor/Development/OneOfOurs/OneOfOurs.cpp.obj"
+"G:/.GameDev/OneOfOurs/Intermediate/Build/Win64/x64/UnrealEditor/Development/OneOfOurs/Master_Character.cpp.obj"
+"G:/.GameDev/OneOfOurs/Intermediate/Build/Win64/x64/UnrealEditor/Development/OneOfOurs/PerModuleInline.gen.cpp.obj"
+"G:/.GameDev/OneOfOurs/Intermediate/Build/Win64/x64/UnrealEditor/Development/OneOfOurs/Default.rc2.res"
+/OUT:"G:/.GameDev/OneOfOurs/Intermediate/Build/Win64/x64/UnrealEditor/Development/OneOfOurs/UnrealEditor-OneOfOurs.lib"

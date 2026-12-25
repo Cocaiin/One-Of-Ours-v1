@@ -1,0 +1,26 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "g:\\.gamedev\\oneofours\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\oneofours\\module.oneofours.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "g:\\.gamedev\\oneofours\\intermediate\\build\\win64\\x64\\oneofourseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "g:\\.gamedev\\oneofours\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\oneofours\\definitions.oneofours.h",
+            "g:\\.gamedev\\oneofours\\intermediate\\build\\win64\\unrealeditor\\inc\\oneofours\\uht\\master_character.gen.cpp",
+            "g:\\.gamedev\\oneofours\\source\\oneofours\\gamefiles\\master_character.h",
+            "f:\\epicgames\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "f:\\epicgames\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "f:\\epicgames\\ue_5.6\\engine\\source\\runtime\\net\\core\\public\\net\\core\\nettoken\\nettokenexportcontext.h",
+            "f:\\epicgames\\ue_5.6\\engine\\source\\runtime\\experimental\\iris\\core\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "f:\\epicgames\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "f:\\epicgames\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "f:\\epicgames\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "f:\\epicgames\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "f:\\epicgames\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
+            "g:\\.gamedev\\oneofours\\intermediate\\build\\win64\\unrealeditor\\inc\\oneofours\\uht\\master_character.generated.h",
+            "g:\\.gamedev\\oneofours\\intermediate\\build\\win64\\unrealeditor\\inc\\oneofours\\uht\\oneofours.init.gen.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
