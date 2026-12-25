@@ -1,0 +1,13 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"G:/.GameDev/One-Of-Ours-v1/OneOfOurs/Content/_Library/Materials/MI_Transparent.uasset",
+				"G:/.GameDev/One-Of-Ours-v1/OneOfOurs/Content/_Library/Materials/Master_Transparent.uasset"
+			]
+		}
+	]
+}

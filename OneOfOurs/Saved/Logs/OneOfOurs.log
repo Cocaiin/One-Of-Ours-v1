@@ -1248,3 +1248,147 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.25-23.54.34:880][ 81]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 711.005676
 [2026.12.25-23.54.35:163][115]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.25-23.54.35:163][116]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 711.280273, Update Interval: 330.630829
+[2026.12.25-23.56.31:698][250]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2026.12.25-23.56.31:704][250]LogContentBrowser: Creating deferred item: NewMaterial
+[2026.12.25-23.56.31:740][252]LogContentBrowser: Renaming the item being created (Deferred Item: NewMaterial).
+[2026.12.25-23.56.35:195][667]LogContentBrowser: Attempting asset rename: NewMaterial -> Master_Transparent
+[2026.12.25-23.56.36:439][667]LogContentBrowser: End creating deferred item NewMaterial
+[2026.12.25-23.56.36:444][667]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_0
+[2026.12.25-23.56.36:947][704]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/_Library/Materials/Master_Transparent.Master_Transparent
+[2026.12.25-23.56.36:988][704]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_1
+[2026.12.25-23.56.36:996][704]LogStreaming: Display: FlushAsyncLoading(474): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.25-23.56.37:039][704]LogStaticMesh: Display: Building static mesh Sphere_inversenormals (Required Memory Estimate: 1.522745 MB)...
+[2026.12.25-23.56.37:075][704]LogStaticMesh: Built static mesh [0.04s] /Engine/EditorMeshes/AssetViewer/Sphere_inversenormals.Sphere_inversenormals
+[2026.12.25-23.56.37:080][704]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Engine/EditorMeshes/AssetViewer/Sphere_inversenormals) ...
+[2026.12.25-23.56.37:126][704]LogStaticMesh: Display: Building static mesh Floor_Mesh (Required Memory Estimate: 0.022237 MB)...
+[2026.12.25-23.56.37:127][704]LogStaticMesh: Built static mesh [0.00s] /Engine/EditorMeshes/AssetViewer/Floor_Mesh.Floor_Mesh
+[2026.12.25-23.56.37:858][704]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.25-23.56.37:858][704]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.37:858][704]MaterialEditorStats: Shader Count: 0
+[2026.12.25-23.56.37:858][704]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.25-23.56.37:873][704]LogSlate: Took 0.006134 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.12.25-23.56.38:069][706]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.25-23.56.38:069][706]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.25-23.56.38:069][706]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.38:069][706]MaterialEditorStats: Shader Count: 1
+[2026.12.25-23.56.38:069][706]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.25-23.56.39:526][867]MaterialEditorStats: Base pass shader: 171 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.25-23.56.39:526][867]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.25-23.56.39:526][867]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.25-23.56.39:526][867]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.39:526][867]MaterialEditorStats: Shader Count: 2
+[2026.12.25-23.56.39:526][867]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.25-23.56.44:523][398]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.25-23.56.44:523][398]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.44:523][398]MaterialEditorStats: Shader Count: 0
+[2026.12.25-23.56.44:523][398]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.25-23.56.45:052][455]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: Resources Used: 7
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.25-23.56.45:052][455]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.25-23.56.45:052][455]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.45:052][455]MaterialEditorStats: Shader Count: 1
+[2026.12.25-23.56.45:052][455]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.25-23.56.46:730][644]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.25-23.56.46:730][644]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.46:730][644]MaterialEditorStats: Shader Count: 0
+[2026.12.25-23.56.46:730][644]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.25-23.56.46:767][647]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: Resources Used: 7
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.25-23.56.46:767][647]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.25-23.56.46:767][647]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.46:767][647]MaterialEditorStats: Shader Count: 1
+[2026.12.25-23.56.46:767][647]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.25-23.56.50:985][767]LogSlate: Window 'Color Picker' being destroyed
+[2026.12.25-23.56.52:367][921]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.25-23.56.52:367][921]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.52:367][921]MaterialEditorStats: Shader Count: 0
+[2026.12.25-23.56.52:367][921]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.25-23.56.52:406][924]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: Resources Used: 7
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.25-23.56.52:406][924]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.25-23.56.52:406][924]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.52:406][924]MaterialEditorStats: Shader Count: 1
+[2026.12.25-23.56.52:406][924]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.25-23.56.53:599][ 61]LogMaterialEditor: Applying material Master_Transparent
+[2026.12.25-23.56.53:750][ 61]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.12.25-23.56.55:511][ 61]LogUObjectHash: Compacting FUObjectHashTables data took   0.53ms
+[2026.12.25-23.56.55:520][ 61]MaterialEditorStats: Base pass shader: 244 instructions
+Stats: Resources Used: 7
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.25-23.56.55:520][ 61]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: Resources Used: 7
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.25-23.56.55:520][ 61]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.25-23.56.55:520][ 61]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.25-23.56.55:520][ 61]MaterialEditorStats: Shader Count: 19
+[2026.12.25-23.56.55:520][ 61]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.25-23.56.56:364][157]LogSlate: Window 'Master_Transparent' being destroyed
+[2026.12.25-23.56.56:368][157]LogSlate: Window 'Master_Transparent' being destroyed
+[2026.12.25-23.56.56:417][157]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.25-23.56.56:418][157]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.25-23.56.56:467][157]LogUObjectHash: Compacting FUObjectHashTables data took   0.59ms
+[2026.12.25-23.56.58:133][342]LogContentBrowser: Deferred new asset file creation: Master_Transparent_Inst
+[2026.12.25-23.56.58:137][342]LogContentBrowser: Creating deferred item: Master_Transparent_Inst
+[2026.12.25-23.56.58:156][343]LogContentBrowser: Renaming the item being created (Deferred Item: Master_Transparent_Inst).
+[2026.12.25-23.57.00:864][668]LogContentBrowser: Attempting asset rename: Master_Transparent_Inst -> MI_Transparent
+[2026.12.25-23.57.00:866][668]LogContentBrowser: End creating deferred item Master_Transparent_Inst
+[2026.12.25-23.57.02:083][762]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.12.25-23.57.03:048][762]LogSlate: Window 'Save Content' being destroyed
+[2026.12.25-23.57.03:056][762]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.25-23.57.03:080][762]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/_Library/Materials/MI_Transparent] ([1] browsable assets)...
+[2026.12.25-23.57.03:118][762]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/_Library/Materials/MI_Transparent.MI_Transparent]
+[2026.12.25-23.57.03:118][762]OBJ SavePackage: Finished generating thumbnails for package [/Game/_Library/Materials/MI_Transparent]
+[2026.12.25-23.57.03:119][762]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/_Library/Materials/MI_Transparent" FILE="G:/.GameDev/One-Of-Ours-v1/OneOfOurs/Content/_Library/Materials/MI_Transparent.uasset" SILENT=true
+[2026.12.25-23.57.03:150][762]LogSavePackage: Moving output files for package: /Game/_Library/Materials/MI_Transparent
+[2026.12.25-23.57.03:150][762]LogSavePackage: Moving 'G:/.GameDev/One-Of-Ours-v1/OneOfOurs/Saved/MI_Transparent1D3D466C428F1177CD783898CD546C2A.tmp' to 'G:/.GameDev/One-Of-Ours-v1/OneOfOurs/Content/_Library/Materials/MI_Transparent.uasset'
+[2026.12.25-23.57.03:156][762]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/_Library/Materials/Master_Transparent] ([1] browsable assets)...
+[2026.12.25-23.57.03:163][762]OBJ SavePackage:     Rendered thumbnail for [Material /Game/_Library/Materials/Master_Transparent.Master_Transparent]
+[2026.12.25-23.57.03:163][762]OBJ SavePackage: Finished generating thumbnails for package [/Game/_Library/Materials/Master_Transparent]
+[2026.12.25-23.57.03:163][762]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/_Library/Materials/Master_Transparent" FILE="G:/.GameDev/One-Of-Ours-v1/OneOfOurs/Content/_Library/Materials/Master_Transparent.uasset" SILENT=true
+[2026.12.25-23.57.03:169][762]LogSavePackage: Moving output files for package: /Game/_Library/Materials/Master_Transparent
+[2026.12.25-23.57.03:169][762]LogSavePackage: Moving 'G:/.GameDev/One-Of-Ours-v1/OneOfOurs/Saved/Master_Transparent02E753244BE4CD1EE312B6918BCB21B7.tmp' to 'G:/.GameDev/One-Of-Ours-v1/OneOfOurs/Content/_Library/Materials/Master_Transparent.uasset'
+[2026.12.25-23.57.03:176][762]LogFileHelpers: InternalPromptForCheckoutAndSave took 120.360 ms
+[2026.12.25-23.57.03:203][762]LogContentValidation: Display: Starting to validate 2 assets
+[2026.12.25-23.57.03:203][762]LogContentValidation: Enabled validators:
+[2026.12.25-23.57.03:204][762]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.25-23.57.03:204][762]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.25-23.57.03:204][762]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.25-23.57.03:204][762]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.25-23.57.03:204][762]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.25-23.57.03:204][762]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.25-23.57.03:206][762]AssetCheck: /Game/_Library/Materials/MI_Transparent Validating asset
+[2026.12.25-23.57.03:206][762]AssetCheck: /Game/_Library/Materials/Master_Transparent Validating asset
+[2026.12.25-23.57.03:337][762]LogSourceControl: Display: Uncontrolled Changelist persistency file saved G:/.GameDev/One-Of-Ours-v1/OneOfOurs/Saved/SourceControl/UncontrolledChangelists.json
